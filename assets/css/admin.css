@@ -1,0 +1,526 @@
+/* ============================================
+   ZERACODE - Admin Panel Styles
+   ============================================ */
+
+/* Dark theme — override Bootstrap defaults */
+.admin-body {
+    --bs-body-bg: #0B1120;
+    --bs-body-color: #FFFFFF;
+    --bs-border-color: rgba(255, 255, 255, 0.08);
+    --bs-link-color: #22C55E;
+    --bs-link-hover-color: #16A34A;
+
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--bg-main) !important;
+    color: var(--text-main) !important;
+}
+
+.admin-body h1,
+.admin-body h2,
+.admin-body h3,
+.admin-body h4,
+.admin-body h5,
+.admin-body h6,
+.admin-body .h1,
+.admin-body .h2,
+.admin-body .h3,
+.admin-body .h4,
+.admin-body .h5,
+.admin-body .h6 {
+    color: var(--text-main);
+}
+
+.admin-body p,
+.admin-body label,
+.admin-body .form-label {
+    color: var(--text-secondary);
+}
+
+.admin-body .text-muted,
+.admin-body small.text-muted {
+    color: var(--text-secondary) !important;
+}
+
+.admin-body a:not(.btn):not(.sidebar-link) {
+    color: var(--accent);
+}
+
+.admin-body .row {
+    --bs-gutter-x: 1rem;
+    --bs-gutter-y: 1rem;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    width: 260px;
+    background: var(--bg-secondary);
+    border-right: 1px solid var(--border);
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 1040;
+    transition: var(--transition);
+}
+
+.admin-sidebar.collapsed {
+    transform: translateX(-260px);
+}
+
+.sidebar-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.sidebar-nav {
+    padding: 1rem 0.75rem;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.7rem 1rem;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    transition: var(--transition);
+    position: relative;
+}
+
+.sidebar-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-main);
+}
+
+.sidebar-link.active {
+    background: rgba(34, 197, 94, 0.1);
+    color: var(--accent);
+}
+
+.sidebar-link i {
+    width: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.sidebar-badge {
+    position: absolute;
+    right: 0.75rem;
+    background: #ef4444;
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 0.15rem 0.4rem;
+    border-radius: 50px;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 1rem 0;
+}
+
+/* Main Content */
+.admin-main {
+    flex: 1;
+    margin-left: 260px;
+    transition: var(--transition);
+    background-color: var(--bg-main);
+    min-height: 100vh;
+}
+
+/* Topbar */
+.admin-topbar {
+    background: var(--bg-main);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.sidebar-toggle {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+}
+
+.sidebar-toggle:hover {
+    background: var(--bg-card);
+    color: var(--text-main);
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Admin Content */
+.admin-content {
+    padding: 1.5rem;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    min-height: calc(100vh - 57px);
+}
+
+.admin-content-header {
+    margin-bottom: 1.25rem;
+}
+
+.admin-content-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: var(--text-main) !important;
+}
+
+.admin-content-header p {
+    color: var(--text-secondary) !important;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+/* Dashboard cards inside admin */
+.admin-body .dashboard-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.15rem;
+    height: auto;
+}
+
+.admin-body .dashboard-card h4,
+.admin-body .dashboard-card h5 {
+    color: var(--text-main);
+}
+
+.admin-body .dashboard-stat .stat-info h4 {
+    color: var(--text-main);
+}
+
+.admin-body .dashboard-stat .stat-info p {
+    color: var(--text-secondary);
+}
+
+/* Tables */
+.admin-body .table-responsive {
+    background: transparent;
+}
+
+.admin-body .table-dark-custom {
+    background: transparent;
+    color: var(--text-secondary);
+}
+
+.admin-body .table-dark-custom tbody tr {
+    background: transparent;
+}
+
+/* Bootstrap form overrides in admin */
+.admin-body .form-control,
+.admin-body .form-select {
+    background-color: var(--bg-secondary);
+    border-color: var(--border);
+    color: var(--text-main);
+}
+
+.admin-body .form-control:focus,
+.admin-body .form-select:focus {
+    background-color: var(--bg-secondary);
+    border-color: var(--accent);
+    color: var(--text-main);
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+}
+
+.admin-body .form-control::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.7;
+}
+
+.admin-body .form-control:disabled,
+.admin-body .form-control[readonly] {
+    background-color: var(--bg-secondary);
+    color: var(--text-secondary);
+}
+
+/* Admin Form Styles */
+.admin-form .form-group,
+.admin-form .form-field {
+    margin-bottom: 0;
+}
+
+.admin-form label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    margin-bottom: 0.35rem;
+}
+
+.admin-form .form-control,
+.admin-form .form-select {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    min-height: 38px;
+}
+
+.admin-form .form-control-sm,
+.admin-form .form-select.form-control-sm {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.85rem;
+    min-height: 36px;
+}
+
+.admin-form .form-control:focus,
+.admin-form .form-select:focus {
+    background: var(--bg-secondary);
+    border-color: var(--accent);
+    color: var(--text-main);
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+}
+
+.admin-form textarea.form-control {
+    min-height: auto;
+    resize: vertical;
+}
+
+/* Compact Project Form */
+.project-form-page {
+    max-width: 1100px;
+}
+
+.project-form-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 56px;
+    z-index: 1020;
+    background: var(--bg-main);
+    padding-top: 0.25rem;
+}
+
+.project-form-toolbar h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 0 0 0.15rem;
+}
+
+.project-form-toolbar p {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.project-form-toolbar-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.project-form-compact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.form-section-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.15rem;
+}
+
+.form-section-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.form-section-head i {
+    color: var(--accent);
+    font-size: 0.9rem;
+}
+
+.form-section-head h5 {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    flex: 1;
+}
+
+.form-section-badge {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--text-secondary);
+    background: var(--bg-secondary);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+}
+
+.form-subsection {
+    margin-top: 0.85rem;
+    padding-top: 0.85rem;
+    border-top: 1px dashed var(--border);
+}
+
+.form-subsection h6 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.form-field .req {
+    color: var(--accent);
+}
+
+.form-field .hint,
+.field-hint {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+.field-hint {
+    display: block;
+    margin-top: 0.3rem;
+}
+
+.file-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.4rem;
+    padding: 0.35rem 0.6rem;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    border-radius: 6px;
+    font-size: 0.75rem;
+    color: var(--accent);
+}
+
+.file-badge i {
+    font-size: 0.7rem;
+}
+
+.thumb-preview {
+    margin-top: 0.5rem;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    max-height: 100px;
+}
+
+.thumb-preview img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+
+.screenshots-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+}
+
+.screenshots-preview img {
+    width: 56px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+}
+
+.form-section-seo {
+    opacity: 0.95;
+}
+
+.form-alert {
+    padding: 0.65rem 0.85rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    margin-bottom: 0.85rem;
+}
+
+.form-alert-error {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #ef4444;
+}
+
+.project-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding: 0.85rem 0 0.5rem;
+    border-top: 1px solid var(--border);
+    margin-top: 0.25rem;
+}
+
+@media (max-width: 767px) {
+    .project-form-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .project-form-toolbar-actions {
+        width: 100%;
+    }
+
+    .project-form-toolbar-actions .btn {
+        flex: 1;
+    }
+}
+
+html.admin-html,
+html.admin-html body.admin-body {
+    background-color: #0B1120 !important;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .admin-sidebar {
+        transform: translateX(-260px);
+    }
+    
+    .admin-sidebar.show {
+        transform: translateX(0);
+    }
+    
+    .admin-main {
+        margin-left: 0;
+    }
+}
