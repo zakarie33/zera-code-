@@ -85,16 +85,14 @@ Update via **Admin → Settings**:
 - Download ownership verification
 - Upload type/size validation
 
-## URLs
+the Website 
 
-| Page        | URL                              |
-|-------------|----------------------------------|
-| Homepage    | `/zera/`                         |
-| Browse      | `/zera/browse.php`               |
-| Admin       | `/zera/admin/`                   |
-| User Dashboard | `/zera/user/dashboard.php`   |
+<img width="1349" height="600" alt="WhatsApp Image 2026-08-24 at 7 41 16 AM" src="https://github.com/user-attachments/assets/7d368c35-cf7d-44ff-bd2a-c3a40bd8c274" />
+
+
 
 ## Support
+
 
 Configure WhatsApp in admin settings for customer support links across the site.
 
